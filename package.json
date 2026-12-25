@@ -1,0 +1,50 @@
+{
+  "name": "@brainzombie/dsh-agent-api",
+  "version": "0.3.1",
+  "description": "Let an external program drive DeepSeek Harness over HTTP: list workspaces and live sessions, create sessions, send messages, inspect status, and archive or unarchive sessions in the host. Host-only, no client bundle, works in the desktop and web profiles.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/server.js",
+    "lib/host.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "engines": {
+      "dsh": ">=0.2.0"
+    }
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "api",
+    "http",
+    "automation",
+    "agent"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BrainZombie/dsh-agent-api.git"
+  },
+  "bugs": {
+    "url": "https://github.com/BrainZombie/dsh-agent-api/issues"
+  },
+  "homepage": "https://github.com/BrainZombie/dsh-agent-api#readme",
+  "license": "MIT"
+}

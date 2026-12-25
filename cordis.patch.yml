@@ -1,0 +1,12 @@
+# Bundle patch layer for @brainzombie/dsh-agent-api.
+# 全局默认 17900（17888 已被宿主自己占用）。
+#   port / host        监听地址（默认 127.0.0.1:17900）
+#   waitMs             默认等待回复的预算（0 = 只投递不等）
+#   defaultWorkspace   请求没给 workspace 时的目录（默认必须显式给）
+- insert:
+    - id: dsh-agent-api
+      name: '@brainzombie/dsh-agent-api'
+      config:
+        port: 17900
+        host: 127.0.0.1
+        waitMs: 0
